@@ -1,0 +1,14 @@
+# Gleam build artifacts
+/build/
+/erl_crash.dump
+
+# AoC inputs (do not commit puzzle inputs)
+/inputs/*.txt
+!/inputs/*.example.txt
+
+# OS/editor
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/

@@ -1,0 +1,12 @@
+name = "aoc2026"
+version = "0.1.0"
+description = "Advent of Code 2026 solutions in Gleam"
+target = "erlang"
+
+[dependencies]
+gleam_stdlib = ">= 0.44.0 and < 2.0.0"
+simplifile = ">= 2.0.0 and < 3.0.0"
+argv = ">= 1.0.2 and < 2.0.0"
+
+[dev-dependencies]
+gleeunit = ">= 1.0.0 and < 2.0.0"
